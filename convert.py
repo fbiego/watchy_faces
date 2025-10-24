@@ -5,9 +5,11 @@ import math, sys
 LV_IMAGE_HEADER_MAGIC = 0x19
 LV_COLOR_FORMAT_I1 = 0x07
 
-def png_to_lvgl_bin(input_path, output_path):
+def png_to_lvgl_bin(input_path, output_path, preview):
     # Load and convert to 1-bit
     img = Image.open(input_path).convert("1")
+    if preview:
+        img = img.resize([150, 150])
     w, h = img.size
     pixels = img.load()
 
@@ -82,4 +84,8 @@ if __name__ == "__main__":
 
     input_file = sys.argv[1]
     output_file = sys.argv[2]
-    png_to_lvgl_bin(input_file, output_file)
+
+    preview = False
+    if len(sys.argv) >= 4:
+        preview = True
+    png_to_lvgl_bin(input_file, output_file, preview)

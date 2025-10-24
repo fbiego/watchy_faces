@@ -2,3 +2,5 @@ preview-build
 preview-bin
 *.h
 *.c
+lvgl-resources.zip
+lved-cli.js
