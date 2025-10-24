@@ -1,0 +1,7 @@
+{
+    "name": "Froggy",
+    "desc": "Frog background",
+    "preview": "C:/faces/froggy/preview.bin",
+    "fonts": [],
+    "images": ["image_froggy"]
+}

@@ -1,0 +1,15 @@
+<screen>
+	<styles>
+		<style name="style_main" text_font="NS_Bold_40" text_color="0x000000" />
+		<style name="style_text" bg_color="0xffffff" bg_opa="255" radius="10" pad_all="5" pad_bottom="0" />
+	</styles>
+	<view style_bg_image_src="img_froggy">
+		<style name="style_main" />
+		<lv_label bind_text="subject_hour" x="129" y="64">
+			<style name="style_text" />
+		</lv_label>
+		<lv_label bind_text="subject_minute" x="133" y="129">
+			<style name="style_text" />
+		</lv_label>
+	</view>
+</screen>
