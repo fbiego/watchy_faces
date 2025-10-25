@@ -4,6 +4,8 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/components/bluetooth/bluetooth_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/icon_text/icon_text_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/screens/froggy/froggy_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/screens/sample/sample_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/screens/segment/segment_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/watchy_faces_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/watchy_faces.c
   ${CMAKE_CURRENT_LIST_DIR}/fonts/NS_Regular_16_data.c

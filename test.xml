@@ -1,6 +1,6 @@
 <test>
-	<view extends="froggy" />
+	<view extends="sample" />
 	<steps>
-		<screenshot_compare path="screens/froggy/preview.png" />
+		<screenshot_compare path="screens/sample/preview.png" />
 	</steps>
 </test>

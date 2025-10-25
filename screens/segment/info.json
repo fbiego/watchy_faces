@@ -1,0 +1,11 @@
+{
+    "desc": "Seven segments",
+    "main": "C:/faces/segment/segment.xml",
+    "preview": "C:/faces/segment/preview.bin",
+    "fonts": [
+        "C:/faces/segment/Segment_30",
+        "C:/faces/segment/Segment_60"
+    ],
+    "images": [],
+    "name": "Segment"
+}

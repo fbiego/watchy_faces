@@ -1,9 +1,10 @@
 {
-    "name": "Froggy",
     "desc": "Frog background",
     "preview": "C:/faces/froggy/preview.bin",
     "fonts": [],
     "images": [
         "C:/faces/froggy/img_froggy.bin"
-    ]
+    ],
+    "main": "C:/faces/froggy/froggy.xml",
+    "name": "Froggy"
 }

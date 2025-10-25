@@ -177,5 +177,7 @@
 		/>
 
 		<!-- Add more fonts below -->
+		<bin name="Segment_60" size="60" src_path="fonts/seven-segment.ttf" bpp="2" range="0x30-0x39" as_file="false" />
+		<bin name="Segment_30" size="30" src_path="fonts/seven-segment.ttf" bpp="2" range="0x20-0x7F" as_file="false" />
 	</fonts>
 </globals>
