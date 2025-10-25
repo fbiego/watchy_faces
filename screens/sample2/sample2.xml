@@ -5,6 +5,6 @@
 	<view>
 		<style name="style_main" />
 		<lv_label bind_text="subject_time" align="center" />
-		<lv_label bind_text="subject_date" align="center" style_text_font="NS_Bold_20" x="2" y="38" />
+		<lv_label bind_text="subject_date" align="center" style_text_font="NS_Bold_20" y="38" />
 	</view>
 </screen>
