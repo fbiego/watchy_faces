@@ -1,6 +1,6 @@
 <test>
-	<view extends="analog" />
+	<view extends="sample" />
 	<steps>
-		<screenshot_compare path="screens/analog/preview.png" />
+		<screenshot_compare path="screens/sample/preview.png" />
 	</steps>
 </test>

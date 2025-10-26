@@ -3,5 +3,6 @@
     "desc": "sample",
     "main": "C:/faces/sample/sample.xml",
     "fonts": [],
-    "images": []
+    "images": [],
+    "preview": "C:/faces/sample/preview.bin"
 }

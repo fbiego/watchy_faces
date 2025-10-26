@@ -2,9 +2,9 @@
 
 | Preview               |  Name               |
 | --------------------- | --------------------|
-| ![Analog](analog/preview.png?raw=true "Analog") | [**Analog**](analog/analog.zip) |
-| ![Froggy](froggy/preview.png?raw=true "Froggy") | [**Froggy**](froggy/froggy.zip) |
-| ![Segment](segment/preview.png?raw=true "Segment") | [**Segment**](segment/segment.zip) |
-| ![Sample](?raw=true "Sample") | [**Sample**](sample/sample.zip) |
-| ![Weather](weather/preview.png?raw=true "Weather") | [**Weather**](weather/weather.zip) |
-| ![Binary](binary/preview.png?raw=true "Binary") | [**Binary**](binary/binary.zip) |
+| ![Analog](analog/preview.png?raw=true "Analog") | [**Analog**](https://github.com/fbiego/watchy_faces/raw/refs/heads/master/screens/analog/analog.zip) |
+| ![Froggy](froggy/preview.png?raw=true "Froggy") | [**Froggy**](https://github.com/fbiego/watchy_faces/raw/refs/heads/master/screens/froggy/froggy.zip) |
+| ![Segment](segment/preview.png?raw=true "Segment") | [**Segment**](https://github.com/fbiego/watchy_faces/raw/refs/heads/master/screens/segment/segment.zip) |
+| ![Sample](sample/preview.png?raw=true "Sample") | [**Sample**](https://github.com/fbiego/watchy_faces/raw/refs/heads/master/screens/sample/sample.zip) |
+| ![Weather](weather/preview.png?raw=true "Weather") | [**Weather**](https://github.com/fbiego/watchy_faces/raw/refs/heads/master/screens/weather/weather.zip) |
+| ![Binary](binary/preview.png?raw=true "Binary") | [**Binary**](https://github.com/fbiego/watchy_faces/raw/refs/heads/master/screens/binary/binary.zip) |

@@ -226,7 +226,7 @@ def process_folder(dirpath, global_images, global_fonts, run_test = False):
 
     create_zip(dest_zip, zip_files)
 
-    readme_json["download"] = f"{folder_rel_path}/{folder_rel_path}.zip"
+    readme_json["download"] = f"https://github.com/fbiego/watchy_faces/raw/refs/heads/master/screens/{folder_rel_path}/{folder_rel_path}.zip"
 
     return readme_json
     
