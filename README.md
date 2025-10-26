@@ -4,7 +4,7 @@ Custom watchfaces for the **Chronos Watchy** firmware — powered by **LVGL’s 
 
 ## Watchfaces
 
-Explore watchfaces here [Watchfaces List](screens/README.md)
+Explore watchfaces here [`Watchfaces List`](screens/README.md)
 
 ## 🧩 How to Create a Watchface
 
@@ -76,7 +76,7 @@ python3 create.py cli
 ```
 This requires `lved-cli.js` and `lvgl-resources.zip` on the root folder.
 Download them from [`LVGL Pro website`](https://pro.lvgl.io/#download)
-This step is required because `as_file="true"` can cause issues when compiling in LVGL Pro.
+This step is required because `as_file="true"` causes issues when compiling in LVGL Pro.
 
 The CLI script automatically:
 - Temporarily switches `as_file to "true"` to generate the font files.
