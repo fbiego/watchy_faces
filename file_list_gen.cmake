@@ -27,8 +27,6 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/fonts/NS_Bold_20_data.c
   ${CMAKE_CURRENT_LIST_DIR}/fonts/NS_Bold_30_data.c
   ${CMAKE_CURRENT_LIST_DIR}/fonts/NS_Bold_40_data.c
-  ${CMAKE_CURRENT_LIST_DIR}/fonts/Segment_60_data.c
-  ${CMAKE_CURRENT_LIST_DIR}/fonts/Segment_30_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/ic_telegram_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/ic_next_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/ic_twitter_data.c

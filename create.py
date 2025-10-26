@@ -280,7 +280,7 @@ def create_faces(run_cli = False):
 
 if __name__ == "__main__":
 
-    cli = len(sys.argv) > 2
+    cli = len(sys.argv) >= 2
     # cli need lved-cli.js & lvgl-resources.zip on the root folder
     # download from https://pro.lvgl.io/#download Command Line Interface according to your platform
     create_faces(cli)
