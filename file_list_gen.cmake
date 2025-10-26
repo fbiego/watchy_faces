@@ -15,6 +15,7 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/widgets/weather_icon/weather_icon_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/screens/analog/analog_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/screens/binary/binary_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/screens/classic/classic_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/screens/froggy/froggy_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/screens/sample/sample_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/screens/segment/segment_gen.c
@@ -27,6 +28,8 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/fonts/NS_Bold_20_data.c
   ${CMAKE_CURRENT_LIST_DIR}/fonts/NS_Bold_30_data.c
   ${CMAKE_CURRENT_LIST_DIR}/fonts/NS_Bold_40_data.c
+  ${CMAKE_CURRENT_LIST_DIR}/fonts/Segment_60_data.c
+  ${CMAKE_CURRENT_LIST_DIR}/fonts/Segment_30_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/ic_telegram_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/ic_next_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/ic_twitter_data.c
@@ -89,4 +92,6 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/images/ic_facebook_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/ic_previous_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/ic_low_battery_data.c
-  ${CMAKE_CURRENT_LIST_DIR}/images/img_froggy_data.c)
+  ${CMAKE_CURRENT_LIST_DIR}/images/img_froggy_data.c
+  ${CMAKE_CURRENT_LIST_DIR}/images/img_hour_hand_data.c
+  ${CMAKE_CURRENT_LIST_DIR}/images/img_minute_hand_data.c)

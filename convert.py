@@ -7,7 +7,18 @@ LV_COLOR_FORMAT_I1 = 0x07
 
 def png_to_lvgl_bin(input_path, output_path, preview):
     # Load and convert to 1-bit
-    img = Image.open(input_path).convert("1")
+    img = Image.open(input_path)
+    # If image has transparency (RGBA or LA)
+    if img.mode in ("RGBA", "LA"):
+        background = Image.new("RGB", img.size, (255, 255, 255))  # white background
+        background.paste(img, mask=img.getchannel("A"))  # use alpha as mask
+        img = background
+    else:
+        img = img.convert("RGB")
+
+    # Now convert to grayscale and then to 1-bit
+    img = img.convert("L")  # grayscale
+    img = img.convert("1")
     if preview:
         img = img.resize([150, 150])
     w, h = img.size

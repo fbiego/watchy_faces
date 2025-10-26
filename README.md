@@ -63,7 +63,7 @@ python3 create.py
 
 ### 7. Upload to Your Device
 
-- Upload your watchface at `https://chronos.ke/manager`
+- Upload your watchface at [`https://chronos.ke/manager`](https://chronos.ke/manager)
 - After the upload completes: 
     - Refresh the page to disconnect.
     - This allows the device to safely return to sleep mode.

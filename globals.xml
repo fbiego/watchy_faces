@@ -123,6 +123,8 @@
 		<!-- Add more images below -->
 
 		<data name="img_froggy" src_path="images/img_froggy.png" color_format="i1" />
+		<data name="img_hour_hand" src_path="images/img_hour_hand.png" color_format="i1" />
+		<data name="img_minute_hand" src_path="images/img_minute_hand.png" color_format="i1" />
 	</images>
 
 	<fonts>

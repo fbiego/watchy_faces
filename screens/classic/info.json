@@ -1,0 +1,11 @@
+{
+    "name": "Classic",
+    "desc": "classic",
+    "main": "C:/faces/classic/classic.xml",
+    "fonts": [],
+    "images": [
+        "C:/faces/classic/img_hour_hand.bin",
+        "C:/faces/classic/img_minute_hand.bin"
+    ],
+    "preview": "C:/faces/classic/preview.bin"
+}

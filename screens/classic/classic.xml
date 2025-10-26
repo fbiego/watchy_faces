@@ -1,0 +1,48 @@
+<screen>
+	<styles>
+		<style name="style_main" text_font="NS_Regular_16" text_color="0x000000" bg_color="0xffffff" />
+		<style
+			name="style_circle"
+			width="200"
+			height="200"
+			radius="100"
+			border_width="3"
+			bg_opa="0"
+			border_color="0x000000"
+			pad_all="0"
+		/>
+	</styles>
+	<view>
+		<style name="style_main" />
+
+		<lv_obj>
+			<style name="style_circle" />
+		</lv_obj>
+
+		<analog_hand
+			src="img_hour_hand"
+			x="93"
+			y="33"
+			pivot_x="7"
+			pivot_y="67"
+			offset="0"
+			bind_rotation="subject_hour_analog"
+		/>
+		<analog_hand
+			src="img_minute_hand"
+			x="94"
+			y="6"
+			pivot_x="6"
+			pivot_y="94"
+			offset="0"
+			bind_rotation="subject_minute_analog"
+		/>
+		<lv_label bind_text="subject_time" align="top_mid" y="40" style_text_font="NS_Regular_30" />
+		<lv_label bind_text="subject_date" align="bottom_mid" y="-60" />
+		<lv_label bind_text="subject_steps" bind_text-fmt="%05d" align="bottom_mid" y="-35" />
+		<lv_label bind_text="subject_battery" bind_text-fmt="%d%%" align="bottom_mid" y="-10" />
+		<weather_icon align="left_mid" x="20" />
+		<lv_label bind_text="subject_temperature" align="right_mid" x="-40" />
+		<lv_label bind_text="subject_temp_unit" align="left_mid" x="161" />
+	</view>
+</screen>
