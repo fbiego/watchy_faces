@@ -1,0 +1,8 @@
+{
+    "name": "Weather",
+    "desc": "weather",
+    "main": "C:/faces/weather/weather.xml",
+    "fonts": [],
+    "images": [],
+    "preview": "C:/faces/weather/preview.bin"
+}

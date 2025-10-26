@@ -1,11 +1,24 @@
 list(
   APPEND
   PROJECT_SOURCES
-  ${CMAKE_CURRENT_LIST_DIR}/components/bluetooth/bluetooth_gen.c
-  ${CMAKE_CURRENT_LIST_DIR}/components/icon_text/icon_text_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/widgets/analog_hand/analog_hand.c
+  ${CMAKE_CURRENT_LIST_DIR}/widgets/analog_hand/analog_hand_xml_parser.c
+  ${CMAKE_CURRENT_LIST_DIR}/widgets/analog_hand/analog_hand_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/widgets/bluetooth/bluetooth.c
+  ${CMAKE_CURRENT_LIST_DIR}/widgets/bluetooth/bluetooth_xml_parser.c
+  ${CMAKE_CURRENT_LIST_DIR}/widgets/bluetooth/bluetooth_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/widgets/icon_text/icon_text.c
+  ${CMAKE_CURRENT_LIST_DIR}/widgets/icon_text/icon_text_xml_parser.c
+  ${CMAKE_CURRENT_LIST_DIR}/widgets/icon_text/icon_text_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/widgets/weather_icon/weather_icon.c
+  ${CMAKE_CURRENT_LIST_DIR}/widgets/weather_icon/weather_icon_xml_parser.c
+  ${CMAKE_CURRENT_LIST_DIR}/widgets/weather_icon/weather_icon_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/screens/analog/analog_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/screens/binary/binary_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/screens/froggy/froggy_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/screens/sample/sample_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/screens/segment/segment_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/screens/weather/weather_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/watchy_faces_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/watchy_faces.c
   ${CMAKE_CURRENT_LIST_DIR}/fonts/NS_Regular_16_data.c
@@ -14,6 +27,8 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/fonts/NS_Bold_20_data.c
   ${CMAKE_CURRENT_LIST_DIR}/fonts/NS_Bold_30_data.c
   ${CMAKE_CURRENT_LIST_DIR}/fonts/NS_Bold_40_data.c
+  ${CMAKE_CURRENT_LIST_DIR}/fonts/Segment_60_data.c
+  ${CMAKE_CURRENT_LIST_DIR}/fonts/Segment_30_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/ic_telegram_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/ic_next_data.c
   ${CMAKE_CURRENT_LIST_DIR}/images/ic_twitter_data.c

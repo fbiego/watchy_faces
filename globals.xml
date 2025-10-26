@@ -17,6 +17,8 @@
 		<string name="subject_date" value="Sun 5 Oct" />
 		<int name="subject_hour" value="12" />
 		<int name="subject_minute" value="45" />
+		<int name="subject_hour_analog" value="3150" />
+		<int name="subject_minute_analog" value="450" />
 		<string name="subject_am_pm" value="AM" />
 		<int name="subject_day" value="5" />
 		<int name="subject_month" value="10" />
@@ -27,6 +29,8 @@
 		<string name="subject_weekday_short" value="Sun" />
 		<string name="subject_weekday_long" value="Sunday" />
 
+		<string name="subject_power_off" value="12" />
+
 		<int name="subject_bluetooth" value="1" />
 		<int name="subject_camera" value="0" />
 		<string name="subject_bluetooth_state" value="Connected" />
@@ -36,6 +40,7 @@
 		<int name="subject_steps" value="1234" />
 		<int name="subject_calories" value="324" />
 		<int name="subject_temperature" value="24" />
+		<int name="subject_weather_icon" value="0" min_value="-1" max_value="7" />
 		<string name="subject_distance" value="1.3" />
 		<string name="subject_distance_unit" value="km" />
 		<string name="subject_temp_unit" value="°C" />
@@ -46,6 +51,7 @@
 		<string name="subject_ble_name" value="Watchy" />
 		<int name="subject_settings_index" value="0" min_value="0" max_value="4" />
 		<int name="subject_settings_view" value="0" />
+		<int name="subject_music_view" value="0" min_value="0" max_value="1" />
 		<string name="subject_camera_state" value="Ready" />
 	</subjects>
 

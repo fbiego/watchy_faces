@@ -1,4 +1,4 @@
-import os, shutil
+import sys, os, shutil
 import json
 import xml.etree.ElementTree as ET
 import subprocess
@@ -113,11 +113,11 @@ def convert_image(src_path, dest_path, preview = False):
         print(f"❌ Missing convert.py or Python executable!")
 
 
-def process_folder(dirpath, global_images, global_fonts):
+def process_folder(dirpath, global_images, global_fonts, run_test = False):
     """Process one folder: detect image usage, update info.json, convert assets."""
     xml_files = [f for f in os.listdir(dirpath) if f.endswith(".xml")]
     if not xml_files:
-        return
+        return None
 
     folder_rel_path = os.path.relpath(dirpath, SCREENS_PATH)
     matched_images = set()
@@ -125,19 +125,24 @@ def process_folder(dirpath, global_images, global_fonts):
 
     print(f"Processing {folder_rel_path}")
     # Generate test file and run it
-    with open("test.xml", "w") as wf:
-        wf.write(f"{TEST_XML.replace("__FOLDER__", folder_rel_path)}")
 
-    subprocess.run(
-        ["./lved-cli.js", "run-test", "./", "./test.xml"],
-        check=True
-    )
+    if run_test: 
+        # basically generate the preview screenshot
+        with open("test.xml", "w") as wf:
+            wf.write(f"{TEST_XML.replace("__FOLDER__", folder_rel_path)}")
+
+        subprocess.run(
+            ["./lved-cli.js", "run-test", "./", "./test.xml"],
+            check=True
+        )
     
     info_path = os.path.join(dirpath, "info.json")
 
     zip_files = []
     zip_files.append(info_path)
     info_data = {}
+    readme_json = {}
+    readme_json["preview"] = ""
 
     if os.path.exists(info_path):
         try:
@@ -204,6 +209,7 @@ def process_folder(dirpath, global_images, global_fonts):
     # Convert preview.png if exists
     preview_png = os.path.join(dirpath, "preview.png")
     if os.path.exists(preview_png):
+        readme_json["preview"] = f"{folder_rel_path}/preview.png"
         preview_bin = os.path.join(dirpath, "preview.bin")
         convert_image(preview_png, preview_bin, True)
         info_data["preview"] = f"C:/faces/{folder_rel_path}/preview.bin"
@@ -213,14 +219,34 @@ def process_folder(dirpath, global_images, global_fonts):
         json.dump(info_data, f, indent=4)
     print(f"✅ Updated {info_path}")
 
+    readme_json["name"] = info_data["name"]
+    readme_json["desc"] = info_data["desc"]
+
     dest_zip = os.path.join(dirpath, f"{folder_rel_path}.zip")
 
     create_zip(dest_zip, zip_files)
 
-def scan_screens(global_images, global_fonts):
+    readme_json["download"] = f"{folder_rel_path}/{folder_rel_path}.zip"
+
+    return readme_json
+    
+
+def scan_screens(global_images, global_fonts, run_test = False):
     """Recursively walk /screens/ and process each subfolder."""
+    """Create the README.md file with the watchfaces"""
+    readme = """## Watchfaces
+
+| Preview               |  Name               |
+| --------------------- | --------------------|
+"""
     for dirpath, _, _ in os.walk(SCREENS_PATH):
-        process_folder(dirpath, global_images, global_fonts)
+        face = process_folder(dirpath, global_images, global_fonts, run_test)
+        if face:
+            readme += f'| ![{face["name"]}]({face["preview"]}?raw=true "{face["name"]}") | [**{face["name"]}**]({face["download"]}) |\n'
+   
+    with open("screens/README.md", "w") as rd:
+        rd.write(readme)
+
 
 def generate_compile_project():
     try:
@@ -239,17 +265,22 @@ def generate_compile_project():
     except FileNotFoundError:
         print(f"❌ Missing lved-cli.js")
 
-def main():
+def create_faces(run_cli = False):
     change_globals_font(new_value="true")
 
-    generate_compile_project()
+    if run_cli:
+        generate_compile_project()
 
     global_images, global_fonts = load_globals()
     print(f"Loaded {len(global_images)} global images and {len(global_fonts)} global fonts")
-    scan_screens(global_images, global_fonts)
+    scan_screens(global_images, global_fonts, run_test=False) # currently not working
 
     change_globals_font(new_value="false")
 
 
 if __name__ == "__main__":
-    main()
+
+    cli = len(sys.argv) > 2
+    # cli need lved-cli.js & lvgl-resources.zip on the root folder
+    # download from https://pro.lvgl.io/#download Command Line Interface according to your platform
+    create_faces(cli)
