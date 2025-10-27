@@ -1,12 +1,12 @@
-# 🕒 Watchy Faces
+# Watchy Faces
 
-Custom watchfaces for the **Chronos Watchy** firmware — powered by **LVGL’s XML runtime feature**.
+Custom watchfaces for the **Chronos Watchy** firmware, powered by [`LVGL’s XML`](https://docs.lvgl.io/master/details/xml/xml/overview.html#xml-overview) runtime feature**.
 
 ## Watchfaces
 
 Explore watchfaces here [`Watchfaces List`](screens/README.md)
 
-## 🧩 How to Create a Watchface
+## How to Create a Watchface
 
 Follow these steps to design and package your own watchface.
 
@@ -25,7 +25,7 @@ Open the project using [**LVGL Pro**](https://pro.lvgl.io/).
 - Place all **images** and **fonts** in their respective folders.  
 - Reference them in [`globals.xml`](globals.xml).
 
-#### 🖼️ Images
+#### Images
 If your image is in color, convert it to a 1-bit format using [**DitherIt**](https://ditherit.com/) before adding it to the images folder.  
 - Use the **I1** format:
 
@@ -33,7 +33,7 @@ If your image is in color, convert it to a 1-bit format using [**DitherIt**](htt
 <data name="img_froggy" src_path="images/img_froggy.png" color_format="i1" />
 ```
 
-#### 🔠 Fonts
+#### Fonts
 
 - Use the `bin` format with `bpp="2"` and `as_file="false"`.
 - (`as_file="true"` may cause LVGL Pro to crash when compiling.)
@@ -68,7 +68,7 @@ python3 create.py
     - Refresh the page to disconnect.
     - This allows the device to safely return to sleep mode.
 
-## ⚠️ Notes & Warnings
+## Notes & Warnings
 
 If your watchface uses custom fonts, run the [`create.py`](create.py) script with the CLI option.
 ```shell
@@ -76,6 +76,7 @@ python3 create.py cli
 ```
 This requires `lved-cli.js` and `lvgl-resources.zip` on the root folder.
 Download them from [`LVGL Pro website`](https://pro.lvgl.io/#download)
+
 This step is required because `as_file="true"` causes issues when compiling in LVGL Pro.
 
 The CLI script automatically:
