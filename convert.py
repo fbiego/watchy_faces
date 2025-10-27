@@ -44,11 +44,12 @@ def png_to_lvgl_bin(input_path, output_path, preview):
     palette[0] = 0xFF
     palette[1] = 0xFF
     palette[2] = 0xFF
-    palette[3] = 0xFF
+    palette[3] = 0x00 # white -> fully transparent
+
     palette[4] = 0x00
     palette[5] = 0x00
     palette[6] = 0x00
-    palette[7] = 0xFF
+    palette[7] = 0xFF # black -> full opaque
 
     # Convert pixels to 1-bit packed data
     data = bytearray()
