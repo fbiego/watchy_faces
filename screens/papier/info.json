@@ -1,0 +1,12 @@
+{
+    "name": "Papier",
+    "desc": "Serif numerals above a fine rule, with day and month. By Norulab.",
+    "main": "C:/faces/papier/papier.xml",
+    "fonts": [
+        "C:/faces/papier/PapierDigits"
+    ],
+    "images": [
+        "C:/faces/papier/papier_frame.bin"
+    ],
+    "preview": "C:/faces/papier/preview.bin"
+}

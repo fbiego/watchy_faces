@@ -9,3 +9,4 @@
 | ![Sample](sample/preview.png?raw=true "Sample") | [**Sample**](https://github.com/fbiego/watchy_faces/raw/refs/heads/master/screens/sample/sample.zip) |
 | ![Weather](weather/preview.png?raw=true "Weather") | [**Weather**](https://github.com/fbiego/watchy_faces/raw/refs/heads/master/screens/weather/weather.zip) |
 | ![Binary](binary/preview.png?raw=true "Binary") | [**Binary**](https://github.com/fbiego/watchy_faces/raw/refs/heads/master/screens/binary/binary.zip) |
+| ![Papier](papier/preview.png?raw=true "Papier") | [**Papier**](https://github.com/fbiego/watchy_faces/raw/refs/heads/master/screens/papier/papier.zip) |
