@@ -125,6 +125,7 @@
 		<data name="img_froggy" src_path="images/img_froggy.png" color_format="i1" />
 		<data name="img_hour_hand" src_path="images/img_hour_hand.png" color_format="i1" />
 		<data name="img_minute_hand" src_path="images/img_minute_hand.png" color_format="i1" />
+		<data name="papier_frame" src_path="images/papier_frame.png" color_format="i1" />
 	</images>
 
 	<fonts>
@@ -187,5 +188,6 @@
 		<!-- Add more fonts below -->
 		<bin name="Segment_60" size="60" src_path="fonts/seven-segment.ttf" bpp="2" range="0x30-0x39" as_file="false" />
 		<bin name="Segment_30" size="30" src_path="fonts/seven-segment.ttf" bpp="2" range="0x20-0x7F" as_file="false" />
+		<bin name="PapierDigits" size="64" src_path="fonts/PapierDigits.ttf" bpp="2" range="0x30-0x39" symbols="" as_file="false" />
 	</fonts>
 </globals>
